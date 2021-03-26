@@ -1,5 +1,3 @@
-# Examples
-
 The only difference in usage between `intlDates` and `useIntlDates` is the context in which they are brought into your project. <br />
 The examples below offer a look into how to import/use this package in both environments for clarity.
 
