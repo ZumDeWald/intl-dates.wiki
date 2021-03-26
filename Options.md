@@ -1,5 +1,3 @@
-# Options
-
 Both `intlDates` and `useIntlDates` will accept an object of these options:
 
 1. **locale** [_optional_]
