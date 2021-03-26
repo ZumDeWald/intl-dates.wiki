@@ -1,0 +1,23 @@
+# Options
+
+Both `intlDates` and `useIntlDates` will accept an object of these options:
+
+1. **locale** [_optional_]
+
+   - default: "default" &nbsp; [_defaults to the locale identified by the browser_]<br />
+   - This option allows you to get date information back in a specific language. <br />
+   - Any valid locale acceptable to [Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl#locales_argument) will work.<br />
+   - Example: `intlDates({ locale: "da-DK" })`
+
+<br />
+
+2. **date** [_optional_]
+
+   - default: today's date <br />
+   - This option allows you to get back date information based on a specific date. <br />
+   - Any value accepted by the JavaScript [Date()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/Date#Parameters) constructor will work. <br />
+   - Example: `useIntlDates({ date: "10/24/2020" })`
+
+## More info:
+- [Examples](https://github.com/ZumDeWald/intl-dates/wiki/examples)
+- [What information is returned](https://github.com/ZumDeWald/intl-dates/wiki/date-info)
