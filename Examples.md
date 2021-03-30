@@ -4,7 +4,7 @@ The examples below offer a look into how to import/use this package in both envi
 ### Jump to section
 - [Common Use](#common-use)
 - [Specify Date](#specify-date)
-- [Specify Local](#specify-locale)
+- [Specify Locale](#specify-locale)
 - [Date Ranges](#date-ranges)
 
 ## Common Use
