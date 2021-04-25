@@ -6,6 +6,7 @@ The examples below offer a look into how to import/use this package in both envi
 - [Specify Date](#specify-date)
 - [Specify Locale](#specify-locale)
 - [Date Ranges](#date-ranges)
+- [Start week on Monday](#start-week-on-monday)
 
 ## Common Use
 
@@ -67,7 +68,7 @@ import { intlDates } from 'intl-dates'; // Bring the function into your code as 
 // Retrieve and destructure the 'dates' object from the intlDates function
 const dates = intlDates({
   date: "2/15/1999"  // Specify a date in options object
-  });
+});
 
 ...
 
@@ -207,3 +208,30 @@ fetch(`[urlToYourAPI]/getByDateRange?startDate=${dates.weekStartDate}&endDate=${
 
     }
 ```
+
+<br />
+
+## Start week on Monday
+Perhaps you live in or are serving a place where a week is considered to start on Monday. The `weekStartsOn` option allows for this. Consider the following if today was _Saturday October 24, 2020_.
+
+> Note: This option currently only affects the weekStartDate and weekEndDate information.
+
+##### Using `intlDates` function
+
+```
+import { intlDates } from 'intl-dates'; // Bring the function into your code as a named export
+
+// Retrieve and destructure the 'dates' object from the intlDates function
+const dates = intlDates({
+  weekStartsOn: "Monday"  // Specify "Monday" or "MON"
+});
+
+console.log(`The start of this week is ${dates.weekStartDate}`);
+console.log(`The end of this week is ${dates.weekEndDate}`);
+
+
+  // The start of this week is 2020-10-19  /* (Monday) */
+  // The end of this week is 2020-10-25  /* (Saturday) */
+
+```
+<br />
