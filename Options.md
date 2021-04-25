@@ -16,6 +16,8 @@ Both `intlDates` and `useIntlDates` will accept an object of these options:
    - Any value accepted by the JavaScript [Date()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/Date#Parameters) constructor will work. <br />
    - Example: `useIntlDates({ date: "10/24/2020" })`
 
+<br />
+
 3. **weekStartsOn** [_optional_]
 
    - default: Sunday <br />
