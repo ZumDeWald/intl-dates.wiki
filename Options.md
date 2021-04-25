@@ -16,6 +16,13 @@ Both `intlDates` and `useIntlDates` will accept an object of these options:
    - Any value accepted by the JavaScript [Date()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/Date#Parameters) constructor will work. <br />
    - Example: `useIntlDates({ date: "10/24/2020" })`
 
+3. **weekStartsOn** [_optional_]
+
+   - default: Sunday <br />
+   - This option allows you to set the start of the week to Monday. <br />
+   - Pass in the string "Monday" or "MON" . <br />
+   - Example: `useIntlDates({ weekStartsOn: "Monday" })`
+
 ## More info:
 - [Examples](https://github.com/ZumDeWald/intl-dates/wiki/examples)
 - [What information is returned](https://github.com/ZumDeWald/intl-dates/wiki/date-info)
