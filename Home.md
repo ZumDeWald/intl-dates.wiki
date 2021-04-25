@@ -4,7 +4,7 @@ This wiki provides additional information for using the `intl-dates` package.
 ## Wiki Sections:
 1. [What is returned by `intl-dates`](https://github.com/ZumDeWald/intl-dates/wiki/date-info)
 2. [Available options](https://github.com/ZumDeWald/intl-dates/wiki/options)
-3. [Examples && use cases](https://github.com/ZumDeWald/intl-dates/wiki/examples)
+3. [Examples & use cases](https://github.com/ZumDeWald/intl-dates/wiki/examples)
 
 
 ### Dependencies
