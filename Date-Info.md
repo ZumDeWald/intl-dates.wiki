@@ -19,8 +19,8 @@ The _dates_ object returned contains the following data:
 | weekdayShort   | string | month short name                | "Thu"        |
 | year           | string | year numeric                    | "2021"       |
 
-> * weekStartDate is the Sunday starting the selected week.
-> * weekEndDate is the Saturday ending the selected week.
+> * weekStartDate defaults to the Sunday starting the selected week (change with 'weekStartsOn' option).
+> * weekEndDate defaults to the Saturday ending the selected week (change with 'weekStartsOn' option).
 
 ## More info
 - [Options](https://github.com/ZumDeWald/intl-dates/wiki/options)
