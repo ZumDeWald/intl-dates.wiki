@@ -14,7 +14,7 @@ Simply get date-related info and format it as you need. Consider the following i
 
 ##### Using `intlDates` function
 
-```
+```javascript
 import { intlDates } from 'intl-dates'; // Bring the function into your code as a named export
 
 // Retrieve and destructure the 'dates' object from the intlDates function
@@ -35,7 +35,7 @@ const dates = intlDates();
 
 ##### Using `useIntlDates` custom hook
 
-```
+```javascript
 import useIntlDates from 'intl-dates'; // Bring the hook into your component
 
 const MyComponent = () => {
@@ -62,7 +62,7 @@ Return date information based on a specific date. Consider if you wanted to get 
 
 ##### Using `intlDates` function
 
-```
+```javascript
 import { intlDates } from 'intl-dates'; // Bring the function into your code as a named export
 
 // Retrieve and destructure the 'dates' object from the intlDates function
@@ -85,7 +85,7 @@ const dates = intlDates({
 
 ##### Using `useIntlDates` custom hook
 
-```
+```javascript
 import useIntlDates from 'intl-dates'; // Bring the hook into your component
 
 const MyComponent = () => {
@@ -116,7 +116,7 @@ Passing a locale through the options object will return the data in a specific l
 
 ##### Using `intlDates` function
 
-```
+```javascript
 import { intlDates } from 'intl-dates'; // Bring the function into your code as a named export
 
 // Retrieve and destructure the 'dates' object from the intlDates function
@@ -139,7 +139,7 @@ const dates = intlDates({
 
 ##### Using `useIntlDates` custom hook
 
-```
+```javascript
 import useIntlDates from 'intl-dates'; // Bring the hook into your component
 
 const MyComponent = () => {
@@ -171,7 +171,7 @@ The following would make the request with the date for Sunday coming from `dates
 
 ##### Using `intlDates` function
 
-```
+```javascript
 import { intlDates } from 'intl-dates'; // Bring the function into your code as a named export
 
 // Retrieve and destructure the 'dates' object from the intlDates function
@@ -187,7 +187,7 @@ fetch(`[urlToYourAPI]/getByDateRange?startDate=${dates.weekStartDate}&endDate=${
 
 ##### Using `useIntlDates` custom hook
 
-```
+```javascript
     import React, { useEffect } from 'react';
     import useIntlDates from 'intl-dates'; // Bring the hook into your component
 
@@ -218,7 +218,7 @@ Perhaps you live in or are serving a place where a week is considered to start o
 
 ##### Using `intlDates` function
 
-```
+```javascript
 import { intlDates } from 'intl-dates'; // Bring the function into your code as a named export
 
 // Retrieve and destructure the 'dates' object from the intlDates function
@@ -235,3 +235,31 @@ console.log(`The end of this week is ${dates.weekEndDate}`);
 
 ```
 <br />
+
+##### Using `useIntlDates` custom hook
+
+```javascript
+import useIntlDates from 'intl-dates'; // Bring the hook into your component
+
+const MyComponent = () => {
+
+  // Retrieve and destructure the 'dates' object from the useIntlDates hook
+  const dates = useIntlDates({
+    weekStartsOn: "Monday"  // Specify "Monday" or "MON"
+  });
+
+  return(
+    <div>
+     <p>
+       The start of this week is {dates.weekStartDate}
+     </p>
+     <p>
+       The end of this week is {dates.weekEndDate}
+     </p>
+    </div>
+  )
+}
+  // The start of this week is 2020-10-19  /* (Monday) */
+  // The end of this week is 2020-10-25  /* (Sunday) */
+
+```
