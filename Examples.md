@@ -231,7 +231,7 @@ console.log(`The end of this week is ${dates.weekEndDate}`);
 
 
   // The start of this week is 2020-10-19  /* (Monday) */
-  // The end of this week is 2020-10-25  /* (Saturday) */
+  // The end of this week is 2020-10-25  /* (Sunday) */
 
 ```
 <br />
