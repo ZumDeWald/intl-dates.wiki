@@ -164,10 +164,11 @@ const MyComponent = () => {
 
 ## Date Ranges
 
-Say you need the date for the first and last day of the week (Sunday and Saturday) to request a range of data from an API for the week. <br /> <br />
-The following would make the request with the date for Sunday coming from `dates.weekStartDate` and the date for Saturday from `dates.weekEndDate` in the format 'YYYY-MM-DD': <br />
+Say you need the dates for the first and last day of a week to request a range of data from an API for that week.
+This would be either Sunday and Saturday of the given week **--or--** Monday and Sunday if `weekStartsOn` option is set to Monday. <br /> <br />
+The following would make the request with the date for the first day of the week coming from `dates.weekStartDate` and the last day of the week from `dates.weekEndDate` in the format 'YYYY-MM-DD': <br />
 
-> Note: Dates are based on the _current_ week if no date is passed as an option, else the dates are based on the week in which the specified date falls.
+> Note: These dates are based on the _current_ week by default, but using the `date` option will change `weekStartDate` and `weekEndDate` to be based on the first and last day of _the week in which the specified date falls_.
 
 ##### Using `intlDates` function
 
